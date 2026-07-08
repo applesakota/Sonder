@@ -11,7 +11,7 @@ import SwiftUI
 struct SonderApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            GetStartedView()
         }
     }
 }
