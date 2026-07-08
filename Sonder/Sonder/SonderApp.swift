@@ -11,7 +11,19 @@ import SwiftUI
 struct SonderApp: App {
     var body: some Scene {
         WindowGroup {
-            GetStartedView()
+            RootView()
+        }
+    }
+}
+
+struct RootView: View {
+    @AppStorage("didFinishOnboarding") private var didFinishOnboarding = false
+
+    var body: some View {
+        if didFinishOnboarding {
+            ContentView()
+        } else {
+            OnboardingView(onFinish: { didFinishOnboarding = true })
         }
     }
 }
