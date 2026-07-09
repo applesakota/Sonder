@@ -16,6 +16,8 @@ struct SideMenuContainer<Content>: View where Content: View {
                     }
                 
                 wrappedContent
+                    .transition(.move(edge: .leading))
+                    .background(.clear)
             }
         }
         .frame(
