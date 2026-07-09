@@ -34,3 +34,24 @@ struct UIConstant {
         static let x8: CGFloat = 16
     }
 }
+
+
+extension UIConstant.Spacing {
+    struct Logo {
+        static let `default`: CGFloat = 50
+    }
+}
+
+extension UIConstant.Spacing {
+    struct SideMenu {
+        static let `default`: CGFloat = 12
+        static let maxWidthLogo: CGFloat = 160
+    }
+}
+
+extension UIConstant.Button {
+    struct CloseButton {
+        static let defaultWidth: CGFloat = 24
+        static let defaultHeight: CGFloat = 24
+    }
+}

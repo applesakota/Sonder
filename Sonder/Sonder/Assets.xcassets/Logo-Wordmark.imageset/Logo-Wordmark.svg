@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 160">
+  <g transform="rotate(-12 80 80)">
+    <polygon points="80,28 112,56 112,130 48,130 48,56"
+             fill="#C4491D" stroke="#C4491D" stroke-width="16" stroke-linejoin="round"/>
+    <circle cx="80" cy="57" r="9" fill="#FAF6F0"/>
+  </g>
+  <text x="150" y="106" font-family="'Instrument Serif', Georgia, serif" font-style="italic"
+        font-size="88" fill="#241F1C">Sonder</text>
+</svg>
