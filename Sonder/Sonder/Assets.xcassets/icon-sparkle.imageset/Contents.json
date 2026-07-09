@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "icon-sparkle.svg",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

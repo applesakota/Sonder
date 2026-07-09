@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "icon-settings-duo.svg",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
